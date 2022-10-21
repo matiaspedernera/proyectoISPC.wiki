@@ -53,4 +53,14 @@ Se definió un mapa de sitio final, se propone la creacion de los primeros dise�
 Se presentó un sketch inicial del diseño de dos secciones iniciales de la página, se realizaron modificaciones entre todos.
 Se deja de tarea inicial comenzar con el maquetado de las dos primeras secciones diseñadas, se resolverán dudas y comentarios a medida que ocurran.
 
+* Daily Martes 4 de Octubre:
+
+Se resolvieron dudas que fueron surgiendo sobre HTML y CSS, se avanza con el diseño de las secciones restantes.
+
+* Retro Jueves 6 de Octubre:
+
+Se reasignaron roles debido al abandono de algunos compañeros en el proyecto, se sugirió tener más llamadas de consulta entre el equipo.
+
+* Daily Domingo 9 de Octubre:
+
 
