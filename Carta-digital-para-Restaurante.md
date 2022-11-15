@@ -63,4 +63,66 @@ Se reasignaron roles debido al abandono de algunos compañeros en el proyecto, s
 
 * Daily Domingo 9 de Octubre:
 
+Se avanza en conjunto con el maquetado de HTML y CSS
+
+* Daily martes 11 de Octubre:
+
+Idem domingo 9 de octubre
+
+* Daily jueves 13 de Octubre:
+
+Idem Domingo 9 de octubre
+
+* Planning Domingo 16 de octubre:
+
+Se repasa Bootstrap, se define como aplicarlo en la página y quien será el/la responsable de tal tarea.
+
+* Daily martes 18 de octubre:
+
+Cerrado el primer sprint, se repasan las tareas pendientes entre todos y se definen responsables.
+
+* Retro jueves 20 de octubre:
+
+Se analiza con todo el equipo que fallo, que salio bien en el sprint 1
+
+* Daily Domingo 23 de octubre:
+
+Se comienza la división de tareas del Sprint 2, enfocandonse en los conocimientos de BE que se deben adquirir.
+
+* Daily Martes 25 de Octubre:
+
+Se continua trabajando en lo previamente declarado
+
+* Daily Jueves 27 de Octubre:
+
+Se hace foco en Javascript, conocimientos a adquirir y resolución de dudas
+
+* Planning Domingo 30 de octubre:
+
+Se continúa trabajando y haciendo foco en Backend y Javascript
+
+* Daily Martes 1 de noviembre: 
+
+Se continúan trabajando en las tareas divididas y se resuelven dudas o conflictos
+
+* Retro Jueves 3 de noviembre:
+
+Se resuelven dudas entre todos los integrantes
+
+* Daily Domingo 6 de noviembre:
+
+Se trabajan en las ultimas tareas del sprint
+
+* Daily Martes 8 de noviembre:
+
+Se trabajan en las ultimas tareas del sprint
+
+* Daily Jueves 10 de noviembre:
+
+Se trabajan en las ultimas tareas del sprint
+
+* Domingo 13 de noviembre:
+
+Se graban los videos de review y se finalizan las ultimas tareas
+
 
