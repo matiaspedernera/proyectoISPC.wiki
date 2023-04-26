@@ -22,5 +22,6 @@ Se establecieron los roles de cada integrante.
 
 * Daily Viernes 21 de Abril:
 
-* Planning 
+* Planning Martes 25 de Abril:
+
 
