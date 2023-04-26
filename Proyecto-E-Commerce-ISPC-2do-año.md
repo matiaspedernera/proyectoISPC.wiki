@@ -1,0 +1,26 @@
+# Proyecto Integrador ISPC `Carta digital para Restaurante`
+
+## Integrantes:
+
+* Vidaurre Julio Fernando (Scrum Master)
+* Pedernera Matias (Developer)
+* Peralta Ariel (Developer)
+* Figueroa Florencia (Developer)
+* Naveda Juan Ignacio (Developer)
+* Muñoz Mateo (Developer)
+* Micaela Montalli (Developer)
+* Juan Pablo Driz (Developer)
+
+## Registros de ceremonias
+
+### Dailys: Martes, y Viernes de cada semana
+### Planning: Martes cada 2 semanas
+### Retrospectiva: Viernes cada 2 semanas
+
+* Daily Domingo 18 de Abril:
+Se establecieron los roles de cada integrante. 
+
+* Daily Viernes 21 de Abril:
+
+* Planning 
+
