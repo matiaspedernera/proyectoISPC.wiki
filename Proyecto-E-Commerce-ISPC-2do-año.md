@@ -20,8 +20,10 @@
 * Daily Domingo 18 de Abril:
 Se establecieron los roles de cada integrante. 
 
-* Daily Viernes 21 de Abril:
-
+* Retrospectiva Viernes 21 de Abril:
+Se realizó una revisión y análisis del Sprint 0 y su entrega.
+Se enfatizo en la interacción con el tablero del proyecto.
+Se analizo el resultado del trabajo realizado.
 * Planning Martes 25 de Abril:
 
 
