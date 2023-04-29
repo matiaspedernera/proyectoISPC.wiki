@@ -24,6 +24,8 @@ Se establecieron los roles de cada integrante.
 Se realizó una revisión y análisis del Sprint 0 y su entrega.
 Se enfatizo en la interacción con el tablero del proyecto.
 Se analizo el resultado del trabajo realizado.
+
 * Planning Martes 25 de Abril:
 
 
+* Daily Viernes 28 de Abril:
