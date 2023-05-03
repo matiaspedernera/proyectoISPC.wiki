@@ -26,6 +26,7 @@ Se enfatizo en la interacción con el tablero del proyecto.
 Se analizo el resultado del trabajo realizado.
 
 * Planning Martes 25 de Abril:
-
+Se presentaron las tareas del backlog del Sprint 1
+Se dividieron y asignaron las tareas a cada integrante
 
 * Daily Viernes 28 de Abril:
