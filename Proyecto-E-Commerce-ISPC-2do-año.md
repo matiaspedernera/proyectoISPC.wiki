@@ -32,5 +32,5 @@ Se dividieron y asignaron las tareas a cada integrante
 * Daily Viernes 28 de Abril:
 
 * Daily Martes 02 de Mayo: 
-Se restablecio el rol de algunos participantes.
+Se restableció el rol de algunos participantes.
 Se compartió el avance de cada integrante respecto al Sprint 1.
