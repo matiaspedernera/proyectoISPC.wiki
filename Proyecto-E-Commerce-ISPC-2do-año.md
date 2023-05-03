@@ -30,6 +30,10 @@ Se presentaron las tareas del backlog del Sprint 1
 Se dividieron y asignaron las tareas a cada integrante
 
 * Daily Viernes 28 de Abril:
+Se realizó un repaso sobre Git, sus principales comandos y su organización para el proyecto.
+Se revisó el proyecto, estableciendo acuerdos para la organización de issues y pull request.
+Se repasaron las explicaciones brindadas por los docentes en clase sobre Angular.
+Se grabó la reunión para que se pueda repasar el modo de utilizar Git en caso de surgir dudas.
 
 * Daily Martes 02 de Mayo: 
 Se restableció el rol de algunos participantes.
