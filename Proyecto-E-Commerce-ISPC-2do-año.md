@@ -17,36 +17,36 @@
 ## Registros de ceremonias
 
 ### Dailys: Martes, y Viernes de cada semana
-### Planning: Martes cada 2 semanas
-### Retrospectiva: Viernes cada 2 semanas
 
 * Daily Domingo 18 de Abril:
-Se establecieron los roles de cada integrante. 
+  Se establecieron los roles de cada integrante.
+* Daily Viernes 28 de Abril:
+  Se realizó un repaso sobre Git, sus principales comandos y su organización para el proyecto.
+  Se revisó el proyecto, estableciendo acuerdos para la organización de issues y pull request.
+  Se repasaron las explicaciones brindadas por los docentes en clase sobre Angular.
+  Se grabó la reunión para que se pueda repasar el modo de utilizar Git en caso de surgir dudas.
+* Daily Martes 02 de Mayo: 
+  Se restableció el rol de algunos participantes.
+  Se compartió el avance de cada integrante respecto al Sprint 1.
 
-* Retrospectiva Viernes 21 de Abril:
-Se realizó una revisión y análisis del Sprint 0 y su entrega.
-Se enfatizo en la interacción con el tablero del proyecto.
-Se analizo el resultado del trabajo realizado.
+### Planning: Martes cada 2 semanas
 
 * Planning Martes 25 de Abril:
-Se presentaron las tareas del backlog del Sprint 1
-Se dividieron y asignaron las tareas a cada integrante
+  Se presentaron las tareas del backlog del Sprint 1
+  Se dividieron y asignaron las tareas a cada integrante
 
-* Daily Viernes 28 de Abril:
-Se realizó un repaso sobre Git, sus principales comandos y su organización para el proyecto.
-Se revisó el proyecto, estableciendo acuerdos para la organización de issues y pull request.
-Se repasaron las explicaciones brindadas por los docentes en clase sobre Angular.
-Se grabó la reunión para que se pueda repasar el modo de utilizar Git en caso de surgir dudas.
+### Retrospectiva: Viernes cada 2 semanas
 
-* Daily Martes 02 de Mayo: 
-Se restableció el rol de algunos participantes.
-Se compartió el avance de cada integrante respecto al Sprint 1.
+* Retrospectiva Viernes 21 de Abril:
+  Se realizó una revisión y análisis del Sprint 0 y su entrega.
+  Se enfatizo en la interacción con el tablero del proyecto.
+  Se analizo el resultado del trabajo realizado.
 
 * Retrospectiva Viernes 5 de Mayo:
-Se realizó una revisión y análisis del Sprint 1, fechas de cierre y avance de su entrega.
-Se analizó el trabajo en git con respecto a las ramas main, develop y feature.
-Puesta en común de dificultades y/o problemas presentados en el desarrollo de tareas.
-Actualización de integrantes del equipo, por bajas.
+  Se realizó una revisión y análisis del Sprint 1, fechas de cierre y avance de su entrega.
+  Se analizó el trabajo en git con respecto a las ramas main, develop y feature.
+  Puesta en común de dificultades y/o problemas presentados en el desarrollo de tareas.
+  Actualización de integrantes del equipo, por bajas.
 
 
 
