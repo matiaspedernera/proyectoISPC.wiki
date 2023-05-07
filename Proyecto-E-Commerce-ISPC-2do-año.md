@@ -7,9 +7,12 @@
 * Peralta Ariel (Developer)
 * Figueroa Florencia (Developer)
 * Naveda Juan Ignacio (Developer)
-* Muñoz Mateo (Developer)
-* Micaela Montalli (Developer)
 * Juan Pablo Driz (Developer)
+
+## Integrantes iniciales que ya no forman parte del equipo:
+* Muñoz Mateo 
+* Micaela Montalli
+
 
 ## Registros de ceremonias
 
@@ -43,6 +46,7 @@ Se compartió el avance de cada integrante respecto al Sprint 1.
 Se realizó una revisión y análisis del Sprint 1, fechas de cierre y avance de su entrega.
 Se analizó el trabajo en git con respecto a las ramas main, develop y feature.
 Puesta en común de dificultades y/o problemas presentados en el desarrollo de tareas.
+Actualización de integrantes del equipo, por bajas.
 
 
 
