@@ -38,3 +38,11 @@ Se grabó la reunión para que se pueda repasar el modo de utilizar Git en caso 
 * Daily Martes 02 de Mayo: 
 Se restableció el rol de algunos participantes.
 Se compartió el avance de cada integrante respecto al Sprint 1.
+
+* Retrospectiva Viernes 5 de Mayo:
+Se realizó una revisión y análisis del Sprint 1, fechas de cierre y avance de su entrega.
+Se analizó el trabajo en git con respecto a las ramas main, develop y feature.
+Puesta en común de dificultades y/o problemas presentados en el desarrollo de tareas.
+
+
+
