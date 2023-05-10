@@ -32,8 +32,12 @@
 ### Planning: Martes cada 2 semanas
 
 * Planning Martes 25 de Abril:
-  Se presentaron las tareas del backlog del Sprint 1
-  Se dividieron y asignaron las tareas a cada integrante
+  Se presentaron las tareas del backlog del Sprint 1.
+  Se dividieron y asignaron las tareas a cada integrante.
+
+* Planning Martes 09 de Mayo:
+  Se analizaron las tareas del Sprint 2.
+  Se dividieron y asignaron las tareas del sprint.
 
 ### Retrospectiva: Viernes cada 2 semanas
 
