@@ -28,6 +28,10 @@
 * Daily Martes 02 de Mayo: 
   Se restableció el rol de algunos participantes.
   Se compartió el avance de cada integrante respecto al Sprint 1.
+* Daily Martes 16 de Mayo:
+  Se compartió y revisó el avance de cada integrante respecto al Sprint 2.
+  Hablamos sobre las dudas respecto a las tareas del Sprint.
+  Adelantamos la reunión del Viernes (19/05) para el Jueves (18/05).
 
 ### Planning: Martes cada 2 semanas
 
