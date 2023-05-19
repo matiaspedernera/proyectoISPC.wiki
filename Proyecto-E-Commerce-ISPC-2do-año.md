@@ -56,5 +56,6 @@
   Puesta en común de dificultades y/o problemas presentados en el desarrollo de tareas.
   Actualización de integrantes del equipo, por bajas.
 
-
-
+* Retrospectiva Jueves 18 de Mayo:
+  Se dió un status de cada uno de los integrantes, y se mostraron avances y dudas de cada uno.
+  Se decidió pasar la reunión diaria de los dias viernes a los jueves.
