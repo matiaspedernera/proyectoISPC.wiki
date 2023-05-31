@@ -37,6 +37,10 @@
   Se puso en común las dudas e interpretación cruzada de consignas del sprint goal
   Se analizo el material brindado por el docente para la ejecución de tareas
   Se propuso lineamientos de búsqueda de material para apoyo
+* Daily Martes 30 de Mayo:
+  Se indagó sobre los avances de cada participante respecto al sprint 3.
+  Se plantearon dudas y posibles soluciones de diversos problemas.
+  
 
 ### Planning: Martes cada 2 semanas
 
