@@ -43,7 +43,7 @@
   Se analizaron las tareas del Sprint 2.
   Se dividieron y asignaron las tareas del sprint.
 
-### Retrospectiva: Viernes cada 2 semanas
+### Retrospectiva / Review : Viernes cada 2 semanas
 
 * Retrospectiva Viernes 21 de Abril:
   Se realizó una revisión y análisis del Sprint 0 y su entrega.
