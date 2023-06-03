@@ -40,9 +40,10 @@
 * Daily Martes 30 de Mayo:
   Se indagó sobre los avances de cada participante respecto al sprint 3.
   Se plantearon dudas y posibles soluciones de diversos problemas.
-*Daily jueves  01 de junio :
+* Daily jueves  01 de junio :
   Se explicaron algunos problemas con Django y explicaciones con la conexion entre Backend / frontend.
   Se corrigieron dudas  para el sprint 4
+
 ### Planning: Martes cada 2 semanas
 
 * Planning Martes 25 de Abril:
