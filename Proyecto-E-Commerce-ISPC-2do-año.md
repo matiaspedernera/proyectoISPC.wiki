@@ -60,6 +60,11 @@
   Se organizo la división y asignación de tareas
   Se estableció el objetivo del sprint
 
+* Planning Martes 06 de Junio:
+  Se presentaron las tareas del backlog del Sprint 4.
+  Se dividieron y asignaron las tareas del sprint.
+  Se estableció el objetivo del sprint.
+
 ### Retrospectiva / Review : Viernes cada 2 semanas
 
 * Retrospectiva / Review : Viernes 21 de Abril:
