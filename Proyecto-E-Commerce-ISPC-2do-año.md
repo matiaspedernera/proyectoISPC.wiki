@@ -43,6 +43,10 @@
 * Daily jueves  01 de junio :
   Se explicaron algunos problemas con Django y explicaciones con la conexion entre Backend / frontend.
   Se corrigieron dudas  para el sprint 4
+* Daily jueves 08 de junio:
+  Se analizó en grupo las posibles formas de implementar Api de mercado pago al proyecto.
+  Se compartió el avance de cada participante y se detalló las tareas a realizar para el sprint 4.
+  Se corroboró que coincida el código de algunos componentes entre Backend y Frontend para una correcta conexión.
 
 ### Planning: Martes cada 2 semanas
 
