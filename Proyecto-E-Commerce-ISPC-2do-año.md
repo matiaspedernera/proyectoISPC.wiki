@@ -47,6 +47,8 @@
   Se analizó en grupo las posibles formas de implementar Api de mercado pago al proyecto.
   Se compartió el avance de cada participante y se detalló las tareas a realizar para el sprint 4.
   Se corroboró que coincida el código de algunos componentes entre Backend y Frontend para una correcta conexión.
+* Daily Martes 12 de Junio: Se compartió el avance de cada participante respecto al sprint 4, también se compartieron las dudas respecto a las tareas. 
+  Se habló sobre la organización de cada integrante para la realización del video de presentación final del proyecto.
 
 ### Planning: Martes cada 2 semanas
 
@@ -57,7 +59,7 @@
 * Planning Martes 09 de Mayo:
   Se analizaron las tareas del Sprint 2.
   Se dividieron y asignaron las tareas del sprint.
-  Se establecio el Sprint goal.
+  Se estableció el Sprint goal.
 
 * Planning Martes 23 de Mayo:
   Se analizaron las tares del Sprint 3.
@@ -83,5 +85,5 @@
   Actualización de integrantes del equipo, por bajas. Se mostro avances de entrega.
 
 * Retrospectiva Jueves 18 de Mayo:
-  Se dió un status de cada uno de los integrantes, y se mostraron avances de entregas y dudas de cada uno.
-  Se decidió pasar la reunión diaria de los dias viernes a los jueves.
+  Se dio un status de cada uno de los integrantes, y se mostraron avances de entregas y dudas de cada uno.
+  Se decidió pasar la reunión diaria de los días viernes a los jueves.
