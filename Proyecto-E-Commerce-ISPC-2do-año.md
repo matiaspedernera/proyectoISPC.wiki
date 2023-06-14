@@ -47,7 +47,7 @@
   Se analizó en grupo las posibles formas de implementar Api de mercado pago al proyecto.
   Se compartió el avance de cada participante y se detalló las tareas a realizar para el sprint 4.
   Se corroboró que coincida el código de algunos componentes entre Backend y Frontend para una correcta conexión.
-* Daily Martes 12 de Junio: Se compartió el avance de cada participante respecto al sprint 4, también se compartieron las dudas respecto a las tareas. 
+* Daily Martes 13 de Junio: Se compartió el avance de cada participante respecto al sprint 4, también se compartieron las dudas respecto a las tareas. 
   Se habló sobre la organización de cada integrante para la realización del video de presentación final del proyecto.
 
 ### Planning: Martes cada 2 semanas
