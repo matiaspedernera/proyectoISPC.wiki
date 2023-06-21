@@ -84,6 +84,13 @@
   Puesta en común de dificultades y/o problemas presentados en el desarrollo de tareas.
   Actualización de integrantes del equipo, por bajas. Se mostro avances de entrega.
 
-* Retrospectiva Jueves 18 de Mayo:
+* Retrospectiva / Review : Jueves 18 de Mayo:
   Se dio un status de cada uno de los integrantes, y se mostraron avances de entregas y dudas de cada uno.
   Se decidió pasar la reunión diaria de los días viernes a los jueves.
+* Retrospectiva / Review : Jueves 15 de Junio:
+  Se realizó una revisión y análisis del Sprint final, fechas de cierre y avance de su entrega.
+  Se analizó el trabajo en git con respecto a las ramas main, develop y feature.
+  Puesta en común de dificultades y/o problemas presentados en el desarrollo de tareas.
+  Se mostro avances de entrega de MVP y se acuerda trabajos de presentacion de video.
+
+
